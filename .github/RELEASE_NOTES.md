@@ -1,12 +1,15 @@
 ## NOVEDADES
 Actualizado al parche **5.0.0** (*New Horizons*).
 
+✅ **Nyx I ya es accesible**: descripción, minerales, recolectables, sedes de Covalex, Rayari y Shubin, y guías del Diario.
 ✅ **Vehículos nuevos**: Origin M60, Anvil HM6 Auxilia, Greycat MFC, MISC RAPTOR y PELICAN, y la Argo MPUV modular con sus módulos 1C, 1P y 1T.
+✅ **Nuevas naves especiales de Wikelo**: Tiburon, Ironclad, Ironclad Assault, Pitbull, Starlite y M80.
 ✅ **Pinturas nuevas** para la M60 y las series HM6 y MXC, además de racks de bombas para la Starlifter y nuevas variantes de ropa.
-✅ Nueva misión de Hockrow: **Herramientas robadas de Teach's**.
-✅ **Nyx I** actualizado: minerales, recolectables y guías del Diario.
+✅ **Armas y armaduras nuevas**: pistola Hellion, rifle Model-K2, LMG Verdict, la edición "Tripwire" y las armaduras Battalion, Galea y Berkane.
+✅ **Casi 300 títulos de misión nuevos**: encargos locales, Hockrow (con las herramientas robadas de Teach's), Eckhart, Adagio, Covalex, Cornerstone, Bit Zeros y más.
 ✅ **Reputación por facción**: las misiones indican cuánta reputación ganas o pierdes con cada una. Por ejemplo: Eckhart Security 175 / Mercenary Guild 150.
 ✅ Más datos en las misiones: **enfriamientos**, **naves esperadas** y **posibles blueprints**, con las etiquetas de los títulos corregidas.
+✅ **Opciones nuevas**: modo cine en VR (experimental) y telemetría del juego.
 ✅ Correcciones de textos: descripciones de los cascos Field Recon, nombres que faltaban, aUEC en las balizas de servicio y gramática.
 
 ## :point_down: DESCARGA VERSIÓN ESPAÑOL :point_down:
