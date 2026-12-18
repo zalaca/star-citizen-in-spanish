@@ -5,7 +5,7 @@ Actualizado al parche **5.0.0** (*New Horizons*).
 ✅ **Pinturas nuevas** para la M60 y las series HM6 y MXC, además de racks de bombas para la Starlifter y nuevas variantes de ropa.
 ✅ Nueva misión de Hockrow: **Herramientas robadas de Teach's**.
 ✅ **Nyx I** actualizado: minerales, recolectables y guías del Diario.
-✅ **Reputación por facción**: las misiones indican cuánta reputación ganas o pierdes con cada una.
+✅ **Reputación por facción**: las misiones indican cuánta reputación ganas o pierdes con cada una. Por ejemplo: Eckhart Security 175 / Mercenary Guild 150.
 ✅ Más datos en las misiones: **enfriamientos**, **naves esperadas** y **posibles blueprints**, con las etiquetas de los títulos corregidas.
 ✅ Correcciones de textos: descripciones de los cascos Field Recon, nombres que faltaban, aUEC en las balizas de servicio y gramática.
 
